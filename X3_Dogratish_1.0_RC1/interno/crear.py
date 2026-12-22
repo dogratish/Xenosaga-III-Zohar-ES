@@ -5,7 +5,7 @@ HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE))
 from integrar import CFG,PACKS,ZOHAR,SEL,dialogos,elegir,protegido,exigir,huella,seleccionar_zohar,MENSAJES
 MOD='X3_Dogratish_1.0_RC1.zpk'
-FIRMA='468b4b8072c1dfc2a959cc1de8d8bf5cd92c54b458c4abb7d2d2cfebd0bbe5e5'
+FIRMA='a40b7477df0ce1b457cb0c775f001874036e2ca6e95a51c8597beb56731bde3b'
 BASE='35351d050d1431d87592547f2dbd0b632da24ae3a3f674b97db6c260434aa0c2'
 FINAL='50269a87ffe5f331bbf75a38bc23ee82ea329a7b69c0258147a6c4e4911555e2'
 MENSAJES.update(perfil='Elegí la raíz del perfil creado con INTEGRAR, la carpeta que contiene data.',
@@ -78,7 +78,7 @@ def crear(app,perfil,destino,completo=True):
 def main():
     revisar_entrega()
     root=dialogos()
-    app=elegir('Carpeta oficial de Zohar 0.3.1 para Windows x64')
+    app=elegir('Carpeta oficial de Zohar para Windows x64')
     perfil=elegir('Perfil_X3_ES que contiene data y verificado.json')
     destino=elegir('Destino para el mod, fuera de la instalación y del perfil')
     root.destroy()

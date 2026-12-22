@@ -2,14 +2,16 @@ XENOSAGA EPISODE III EN ESPAÑOL
 Adaptación de Dogratish para Project Zohar · 1.0 RC1 · Windows x64
 
 Preparé esta adaptación para usar la traducción de Jin Kisaragi y el audio
-japonés de los dos discos Undub en Project Zohar 0.3.1. Esta versión candidata
+japonés de los dos discos Undub en Project Zohar. Esta versión candidata
 recupera textos de interfaz y corrige el inicio de un subtítulo muy breve.
 
 INICIO RÁPIDO
 
 Descomprimí todo el ZIP en una carpeta donde puedas escribir.
 Necesitás Python 3.10 o superior de 64 bits con Tcl/Tk y la distribución
-oficial de Project Zohar 0.3.1 para Windows x64. Cerrá Zohar antes de empezar.
+oficial de Project Zohar para Windows x64. Cerrá Zohar antes de empezar.
+
+El integrador solo acepta las herramientas oficiales de Zohar que pude verificar.
 
 1. Si partís de dos ISO estadounidenses Undub con la traducción española
    v1.0 de Jin ya aplicada, usá INTEGRAR.cmd. Si el integrador ya preparó

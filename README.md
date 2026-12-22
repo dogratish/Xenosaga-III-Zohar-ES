@@ -1,6 +1,6 @@
 # Xenosaga Episode III en español para Project Zohar
 
-**Versión 1.0 RC1** · Windows x64 · Project Zohar 0.3.1
+**Versión 1.0 RC1** · Windows x64 · Project Zohar
 
 [Descargar el mod listo para importar](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/download/v1.0-rc1/Xenosaga_III_Zohar_ES_v1.0-RC1_Mod.zip) · [Descargar el integrador](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/download/v1.0-rc1/X3_Dogratish_1.0_RC1.zip) · [Notas de la versión](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/tag/v1.0-rc1)
 
@@ -8,7 +8,7 @@ Adapté la traducción de Jin Kisaragi para jugar Xenosaga Episode III en españ
 
 ## ¿Qué archivo descargo?
 
-Necesitás [Project Zohar 0.3.1 para Windows x64](https://github.com/OpokXeno/project-zohar/releases/tag/0.3.1) y los dos discos de la edición estadounidense con la traducción española v1.0 de Jin Kisaragi para la edición Undub ya aplicada.
+Necesitás [Project Zohar para Windows x64](https://github.com/OpokXeno/project-zohar/releases) y los dos discos de la edición estadounidense con la traducción española v1.0 de Jin Kisaragi para la edición Undub ya aplicada.
 
 | Si ya tenés… | Descarga |
 |---|---|
@@ -27,7 +27,7 @@ Para desactivar mi adaptación, cerrá el juego y deshabilitala desde **Mods**. 
 
 ## Preparar los discos con el integrador
 
-Para usar el integrador necesitás Python 3.10 o posterior de 64 bits con Tcl/Tk y 18 GiB libres. Probé el asistente con Python 3.13. Extraé `X3_Dogratish_1.0_RC1.zip` en una carpeta nueva y cerrá Zohar.
+Para usar el integrador necesitás Python 3.10 o posterior de 64 bits con Tcl/Tk y 18 GiB libres. El integrador solo acepta las herramientas oficiales de Zohar que pude verificar. Probé el asistente con Python 3.13. Extraé `X3_Dogratish_1.0_RC1.zip` en una carpeta nueva y cerrá Zohar.
 
 Ejecutá `INTEGRAR.cmd` y elegí las dos ISO, la carpeta de Zohar y un destino nuevo. Si empezás desde cero, elegí **No** cuando el asistente pregunte si querés reanudar. Esperá la comprobación de los seis paquetes. Después usá `ABRIR_GESTOR.cmd` con `Perfil_X3_ES` e importá el ZPK del ZIP del mod como explico arriba. Si preferís generar ese mismo archivo en tu equipo, usá `CREAR_MOD.cmd` en lugar de descargarlo.
 
@@ -43,7 +43,7 @@ También preparé una [lista de pruebas sin spoilers](X3_Dogratish_1.0_RC1/PRUEB
 
 Conservé los 2.716 textos de subtítulos de la edición de referencia. Verifiqué las 865 tablas de la RC1 frente a la beta.2 y comprobé que las 32 muestras del ajuste de tiempo coincidieran. La prueba dirigida de la RC1 terminó sin errores, con un aviso de reserva de memoria.
 
-Todavía me queda comprobar la sincronización con las voces durante una partida completa, revisar algunos rótulos y verificar el cambio de disco al llegar de forma natural. En Zohar 0.4.0 solo hice pruebas parciales con herramientas de la beta. Para esta RC1 usé 0.3.1.
+Todavía me queda comprobar la sincronización con las voces durante una partida completa, revisar algunos rótulos y verificar el cambio de disco al llegar de forma natural.
 
 [Qué probé y qué queda pendiente](X3_Dogratish_1.0_RC1/COBERTURA.md) · [Informe técnico](X3_Dogratish_1.0_RC1/TECNICO.md) · [Historial de cambios](CHANGELOG.md)
 

@@ -131,7 +131,7 @@ def main():
         from tkinter import messagebox
         resume=None
         iso=[elegir('Elegí una de las ISO traducidas',True),elegir('Elegí la otra ISO traducida',True)]
-        app=elegir('Carpeta de Project Zohar 0.3.1 con zohar.exe')
+        app=elegir('Carpeta de Project Zohar con zohar.exe')
         if messagebox.askyesno('Integración','¿Querés retomar una preparación anterior con el primer disco ya convertido?'):
             resume=elegir('Carpeta X3_pendiente_ con el primer disco completo')
         base=resume.parent if resume else elegir('Destino del perfil nuevo. Reservá 18 GiB libres.')
@@ -140,8 +140,8 @@ def main():
 MENSAJES={
     'espacio':'Espacio insuficiente. Reservá 18 GiB en la unidad de destino.',
     'perfil_existente':'Ya existe un perfil con ese nombre. Elegí otra carpeta de destino.',
-    'herramientas_distintas':'Seleccioná la carpeta oficial completa de Zohar 0.3.1 para Windows x64.',
-    'ejecutable_distinto':'El ejecutable no corresponde a la referencia de Zohar 0.3.1 para Windows x64.',
+    'herramientas_distintas':'Seleccioná la carpeta oficial completa de Zohar para Windows x64.',
+    'ejecutable_distinto':'El ejecutable no corresponde a la referencia de Zohar para Windows x64.',
     'edicion_incorrecta':'Se necesitan las dos ISO estadounidenses Undub con la traducción v1.0 de Jin.',
     'dos_imagenes':'Elegí dos discos diferentes.',
     'carpeta_alterada':'No es un punto válido de reanudación. Usá una carpeta nueva.',

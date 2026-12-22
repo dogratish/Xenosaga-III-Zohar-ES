@@ -1,5 +1,5 @@
 XENOSAGA EPISODE III EN ESPAÑOL PARA PROJECT ZOHAR
-Versión 1.0 RC1 · Windows x64 · Project Zohar 0.3.1
+Versión 1.0 RC1 · Windows x64 · Project Zohar
 
 Adapté la traducción de Jin Kisaragi para jugar Xenosaga Episode III en español con las voces en japonés. Recuperé los textos de interfaz que Project Zohar gestiona por separado y corregí el inicio de un subtítulo que apenas llegaba a verse.
 
@@ -8,7 +8,7 @@ X3_Dogratish_1.0_RC1.zpk
 
 REQUISITOS
 
-Necesitás un perfil de Project Zohar 0.3.1 con los dos discos de la edición
+Necesitás un perfil de Project Zohar con los dos discos de la edición
 estadounidense ya convertidos a partir de las ISO con la traducción de
 Jin Kisaragi v1.0 para la edición Undub.
 Si todavía no preparaste el perfil, leé el apartado siguiente.
@@ -32,6 +32,7 @@ SI TODAVÍA TENÉS LAS ISO SIN CONVERTIR
 
 Usá el integrador que dejé en la misma versión de GitHub.
 https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/tag/v1.0-rc1
+El integrador solo acepta las herramientas oficiales de Zohar que pude verificar.
 Archivo del integrador · X3_Dogratish_1.0_RC1.zip
 
 Extraelo y ejecutá INTEGRAR.cmd para preparar ambos discos. Al terminar,

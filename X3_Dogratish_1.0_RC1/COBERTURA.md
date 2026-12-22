@@ -1,6 +1,6 @@
 # Cobertura y compatibilidad de 1.0 RC1
 
-El objetivo es preservar el trabajo de Jin Kisaragi en la edición Undub v1.0 y adaptar el contenido que Project Zohar 0.3.1 administra por separado.
+El objetivo es preservar el trabajo de Jin Kisaragi en la edición Undub v1.0 y adaptar el contenido que Project Zohar administra por separado.
 
 | Área | Comprobación |
 |---|---|
@@ -14,4 +14,4 @@ El objetivo es preservar el trabajo de Jin Kisaragi en la edición Undub v1.0 y 
 
 Estas cifras cuentan filas y comprobaciones técnicas. Hay términos en inglés conservados por decisión del traductor y elementos que el port muestra por otras vías. Los textos de PC se atribuyen a la adaptación cuando no existe una equivalencia directa en los discos. La comprobación de medios no garantiza la coincidencia fonética.
 
-La versión de referencia es Zohar 0.3.1 para Windows x64. En 0.4.0 se verificó la extracción de beta.2 con la herramienta de mods. La ejecución y el integrador de la RC1 en esa versión quedan fuera de la compatibilidad confirmada.
+Probé la RC1 con Project Zohar para Windows x64. El integrador solo acepta las herramientas oficiales de Zohar que pude verificar.

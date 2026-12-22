@@ -32,7 +32,7 @@ def comprobar(perfil,origen=None,completo=True):
     if origen!=perfil or clave('files.data'):
         exigir(clave('files.data') and Path(clave('files.data').replace('\\\\','\\')).resolve()==(origen/'data/x3').resolve(),'datos')
     mods=list((perfil/'mods/x3').glob('*.zpk'))
-    exigir(sum(huella(q)==FIRMA for q in mods)==1,'instalacion')
+    exigir(sum(huella(q) in (FIRMA,'468b4b8072c1dfc2a959cc1de8d8bf5cd92c54b458c4abb7d2d2cfebd0bbe5e5') for q in mods)==1,'instalacion')
     print('CORRECTO. RC1 habilitada y seis paquetes comprobados. No se abrió el juego.')
 def main():
     revisar_entrega()

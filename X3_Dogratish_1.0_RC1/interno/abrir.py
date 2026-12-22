@@ -6,7 +6,7 @@ from integrar import dialogos,elegir,exigir,huella,PACKS,ZOHAR,protegido
 def gestor():
     from tkinter import messagebox
     root=dialogos()
-    app=elegir('Carpeta de Project Zohar 0.3.1 con zohar.exe')
+    app=elegir('Carpeta de Project Zohar con zohar.exe')
     exe=app/'zohar.exe'
     exigir(huella(exe)==ZOHAR,'ejecutable_distinto')
     perfil=elegir('Elegí Perfil_X3_ES, la carpeta que contiene data')

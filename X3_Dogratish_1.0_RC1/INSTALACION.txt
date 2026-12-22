@@ -1,10 +1,11 @@
 INSTALACIÓN DE EPISODE III · 1.0 RC1
 
 ANTES DE EMPEZAR
-Usá Windows x64, Python 3.10+ de 64 bits con Tcl/Tk y Zohar 0.3.1 para
-Windows x86_64. El asistente valida las huellas de esa versión. Si tenés
-otra, conservá tu instalación y descomprimí la 0.3.1 en otra carpeta.
-https://github.com/OpokXeno/project-zohar/releases/tag/0.3.1
+Usá Windows x64, Python 3.10 o posterior de 64 bits con Tcl/Tk y la
+instalación oficial completa de Project Zohar para Windows x64.
+El integrador solo acepta las herramientas oficiales que pude verificar.
+Conservá cada instalación en una carpeta separada.
+https://github.com/OpokXeno/project-zohar/releases
 
 Usá las dos ISO Undub en español v1.0 ya parcheadas. No vuelvas a aplicar
 los parches. Conservá tus originales. El integrador necesita 18 GiB libres
@@ -22,7 +23,7 @@ Si ya tenés el perfil preparado con INTEGRAR.cmd, pasá al apartado B.
    que contiene paso.json. Si cambió el estado, usá otro destino vacío.
 
 B. GENERAR EL MOD
-1. Ejecutá CREAR_MOD.cmd y elegí la misma instalación de Zohar 0.3.1.
+1. Ejecutá CREAR_MOD.cmd y elegí la misma instalación de Zohar.
 2. Seleccioná Perfil_X3_ES, la carpeta con data y verificado.json.
 3. Elegí una carpeta de salida independiente de Zohar y del perfil. Esperá
    a que aparezca «RC1 comprobada». El archivo X3_Dogratish_1.0_RC1.zpk
@@ -51,7 +52,8 @@ aceptá el reemplazo. Conservá la carpeta de datos, configuración y partidas.
 La traducción que procede de las ISO seguirá presente al retirar el mod.
 
 SI ALGO FALLA
-• Si se rechaza la versión, revisá que la carpeta sea la oficial 0.3.1 x64.
+• Si el integrador rechaza las herramientas, comprobá que estén juntas
+  en una carpeta de la distribución oficial para Windows x64.
 • Si faltan archivos, extraé el ZIP completo en otra carpeta.
 • Si el perfil no se reconoce, elegí la raíz del perfil del integrador.
 • Si el juego aparece sin el cambio, cerralo, revisá Enabled y volvé a abrir

@@ -5,8 +5,8 @@ Asistencia técnica y de programación mediante inteligencia artificial.
 Adaptación no oficial, independiente de Project Zohar.
 El integrador deriva del diagnóstico 0.1.0 de Dogratish.
 
-Project Zohar 0.3.1, licencia MIT
-https://github.com/OpokXeno/project-zohar/releases/tag/0.3.1
+Project Zohar, licencia MIT
+https://github.com/OpokXeno/project-zohar/releases
 4de2fcf56735af9d37ede45cb6dd8a1bab23da79
 Se conserva el aviso de licencia en interno/Licencia_Zohar.txt.
 
