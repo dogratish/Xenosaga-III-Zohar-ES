@@ -44,4 +44,4 @@ Quiero agradecerle a **Jin Kisaragi** por su traducción original al español. A
 
 Soy **Dogratish**. Hice la adaptación a Project Zohar con asistencia de inteligencia artificial para las tareas técnicas y de programación. En [Créditos](X3_Dogratish_1.0_RC1/CREDITOS.txt) detallo las herramientas que usé y sus licencias.
 
-Este es un proyecto independiente de Project Zohar. Tengo pendiente la autorización de Jin para compartir esta adaptación.
+Mantengo esta adaptación como un proyecto independiente de Project Zohar.
