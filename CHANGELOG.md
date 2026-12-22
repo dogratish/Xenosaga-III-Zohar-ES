@@ -2,6 +2,7 @@
 
 ## [1.0 RC1](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/tag/v1.0-rc1)
 
+- Agregué el [mod listo para importar](LEEME.txt) como segunda descarga de la RC1. El ZIP contiene el ZPK y un LEEME. Mantuve el integrador para preparar los discos.
 - Preparé la primera candidata para Project Zohar 0.3.1 con un integrador, un generador del mod y un verificador de instalación.
 - Comparé las 19.223 filas de las 865 tablas con la beta.2. Todas coincidieron.
 - Volví a medir el ajuste de tiempo en el motor y confirmé las 32 muestras de referencia.

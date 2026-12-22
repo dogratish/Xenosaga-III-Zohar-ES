@@ -2,33 +2,42 @@
 
 **Versión 1.0 RC1** · Windows x64 · Project Zohar 0.3.1
 
-[Descargar el ZIP para PC](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/download/v1.0-rc1/X3_Dogratish_1.0_RC1.zip) · [Notas de la versión](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/tag/v1.0-rc1) · [Guía de instalación](X3_Dogratish_1.0_RC1/INSTALACION.txt)
+[Descargar el mod listo para importar](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/download/v1.0-rc1/Xenosaga_III_Zohar_ES_v1.0-RC1_Mod.zip) · [Descargar el integrador](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/download/v1.0-rc1/X3_Dogratish_1.0_RC1.zip) · [Notas de la versión](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/tag/v1.0-rc1)
 
-Preparé esta adaptación para poder jugar Xenosaga Episode III en español en PC con las voces en japonés. Partí de la traducción de Jin Kisaragi para la edición Undub. Recuperé los textos de interfaz que Project Zohar gestiona por separado y corregí el inicio de un subtítulo que apenas llegaba a verse.
+Adapté la traducción de Jin Kisaragi para jugar Xenosaga Episode III en español con las voces en japonés. Recuperé los textos de interfaz que Project Zohar gestiona por separado y corregí el inicio de un subtítulo que apenas llegaba a verse.
 
-En el ZIP incluí las herramientas para generar el mod en tu equipo a partir de tus propios discos. Las ISO originales quedan intactas.
+## ¿Qué archivo descargo?
 
-## Requisitos
+Necesitás [Project Zohar 0.3.1 para Windows x64](https://github.com/OpokXeno/project-zohar/releases/tag/0.3.1) y los dos discos de la edición estadounidense con la traducción española v1.0 de Jin Kisaragi para la edición Undub ya aplicada.
 
-- Los dos discos de la edición estadounidense en formato ISO, con la traducción española v1.0 de Jin Kisaragi para la edición Undub ya aplicada.
-- [Project Zohar 0.3.1 para Windows x64](https://github.com/OpokXeno/project-zohar/releases/tag/0.3.1), con la distribución completa en una carpeta independiente.
-- Python 3.10 o posterior de 64 bits con Tcl/Tk. Hice las pruebas con Python 3.13.
-- 18 GiB libres para la preparación inicial.
+| Si ya tenés… | Descarga |
+|---|---|
+| Ambos discos traducidos y convertidos en un perfil compatible | [Mod listo para importar](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/download/v1.0-rc1/Xenosaga_III_Zohar_ES_v1.0-RC1_Mod.zip). Incluí el ZPK y un LEEME. |
+| Las dos ISO traducidas, todavía sin convertir | [Integrador](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/download/v1.0-rc1/X3_Dogratish_1.0_RC1.zip). Prepara el perfil para importar el ZPK. También permite generarlo en tu PC. |
 
-## Instalación
+## Instalar el mod en un perfil compatible
 
-1. Extraé el [ZIP de la RC1](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/download/v1.0-rc1/X3_Dogratish_1.0_RC1.zip) en una carpeta nueva y cerrá Zohar.
-2. Ejecutá `INTEGRAR.cmd`. Elegí las dos ISO y la carpeta de Zohar 0.3.1. Si empezás desde cero, respondé **No** cuando pregunte si querés reanudar. Esperá la confirmación de los seis paquetes.
-3. Ejecutá `CREAR_MOD.cmd`. Seleccioná la misma instalación de Zohar, el perfil `Perfil_X3_ES` que preparaste y una carpeta de salida independiente.
-4. Abrí `ABRIR_GESTOR.cmd` con ese perfil. En **Mods → Episode III → Add a mod → Add mod pack (.zpk)** elegí `X3_Dogratish_1.0_RC1.zpk`. Dejá habilitada solo la RC1.
+1. Extraé `Xenosaga_III_Zohar_ES_v1.0-RC1_Mod.zip`. Para importar el ZPK no necesitás Python.
+2. Cerrá el juego. Si ya usabas una beta, guardá una copia del perfil y de tus partidas.
+3. Abrí el gestor con el perfil de los discos traducidos. Elegí **Mods → Episode III → Add a mod → Add mod pack (.zpk)**.
+4. Seleccioná `X3_Dogratish_1.0_RC1.zpk` de la carpeta que extrajiste. Si el gestor ofrece actualizar mi beta, reemplazá solo esa adaptación.
+5. Dejá habilitada una sola versión de mi mod, la **1.0 RC1**. Desactivá cualquier complemento anterior de sincronía. Iniciá el juego desde el mismo perfil.
 
-Si ya preparaste los dos discos con mi integrador, podés empezar en el paso 3. En la [guía de instalación](X3_Dogratish_1.0_RC1/INSTALACION.txt) explico cómo reanudar la preparación, actualizar una beta o volver atrás.
+Para desactivar mi adaptación, cerrá el juego y deshabilitala desde **Mods**. En el [LEEME del mod](LEEME.txt) explico cómo volver al perfil anterior.
+
+## Preparar los discos con el integrador
+
+Para usar el integrador necesitás Python 3.10 o posterior de 64 bits con Tcl/Tk y 18 GiB libres. Probé el asistente con Python 3.13. Extraé `X3_Dogratish_1.0_RC1.zip` en una carpeta nueva y cerrá Zohar.
+
+Ejecutá `INTEGRAR.cmd` y elegí las dos ISO, la carpeta de Zohar y un destino nuevo. Si empezás desde cero, elegí **No** cuando el asistente pregunte si querés reanudar. Esperá la comprobación de los seis paquetes. Después usá `ABRIR_GESTOR.cmd` con `Perfil_X3_ES` e importá el ZPK del ZIP del mod como explico arriba. Si preferís generar ese mismo archivo en tu equipo, usá `CREAR_MOD.cmd` en lugar de descargarlo.
+
+En la [guía del integrador](X3_Dogratish_1.0_RC1/INSTALACION.txt) explico los requisitos y cómo resolver los problemas de instalación.
 
 ## Cómo comprobar que funciona
 
-Con el gestor cerrado, ejecutá `COMPROBAR.cmd` y elegí el mismo perfil `Perfil_X3_ES`. Si aparece **CORRECTO**, el verificador encontró los seis paquetes y la RC1 activa. También preparé una [lista de pruebas sin spoilers](X3_Dogratish_1.0_RC1/PRUEBAS.txt) para que puedas comprobarla mientras jugás.
+En el ZIP del integrador incluí `COMPROBAR.cmd`. Con el gestor cerrado, ejecutalo y elegí el perfil `Perfil_X3_ES` que preparaste con el integrador. El mensaje **CORRECTO** confirma que el verificador encontró los seis paquetes y la RC1 activa.
 
-Podés verificar la descarga con el [SHA-256 del ZIP](SHA256SUMS.txt).
+También preparé una [lista de pruebas sin spoilers](X3_Dogratish_1.0_RC1/PRUEBAS.txt) para cuando juegues. Podés verificar cualquiera de las dos descargas con las [huellas SHA-256](SHA256SUMS.txt).
 
 ## Estado del proyecto
 

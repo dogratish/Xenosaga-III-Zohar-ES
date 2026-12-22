@@ -1,0 +1,55 @@
+XENOSAGA EPISODE III EN ESPAÑOL PARA PROJECT ZOHAR
+Versión 1.0 RC1 · Windows x64 · Project Zohar 0.3.1
+
+Adapté la traducción de Jin Kisaragi para jugar Xenosaga Episode III en español con las voces en japonés. Recuperé los textos de interfaz que Project Zohar gestiona por separado y corregí el inicio de un subtítulo que apenas llegaba a verse.
+
+Incluí el mod listo para importar. El archivo que tenés que elegir es
+X3_Dogratish_1.0_RC1.zpk
+
+REQUISITOS
+
+Necesitás un perfil de Project Zohar 0.3.1 con los dos discos de la edición
+estadounidense ya convertidos a partir de las ISO con la traducción de
+Jin Kisaragi v1.0 para la edición Undub.
+Si todavía no preparaste el perfil, leé el apartado siguiente.
+Para importar el ZPK en un perfil compatible no hace falta Python.
+
+INSTALACIÓN EN UN PERFIL YA PREPARADO
+
+1. Extraé el ZIP completo. Dejá el archivo .zpk tal como está.
+2. Cerrá el juego. Si venís de una beta, conservá una copia del perfil,
+   las partidas y el mod anterior antes de actualizar.
+3. Abrí el gestor de Project Zohar con el perfil de los discos traducidos.
+   En Mods, seleccioná Episode III, luego Add a mod y Add mod pack (.zpk).
+4. Elegí X3_Dogratish_1.0_RC1.zpk de la carpeta que extrajiste.
+   No selecciones main.zpk ni los demás archivos de datos del juego.
+5. Si ya tenías mi beta, aceptá reemplazar únicamente esa adaptación.
+   En Enabled dejá activa una sola versión de mi mod, la 1.0 RC1.
+   Desactivá también cualquier complemento anterior de sincronía.
+6. Iniciá el juego desde ese mismo perfil.
+
+SI TODAVÍA TENÉS LAS ISO SIN CONVERTIR
+
+Usá el integrador que dejé en la misma versión de GitHub.
+https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/tag/v1.0-rc1
+Archivo del integrador · X3_Dogratish_1.0_RC1.zip
+
+Extraelo y ejecutá INTEGRAR.cmd para preparar ambos discos. Al terminar,
+abrí Perfil_X3_ES con ABRIR_GESTOR.cmd e importá el ZPK de este ZIP.
+Si ya tenés el ZPK, podés omitir CREAR_MOD.cmd.
+El integrador incluye la guía completa y un verificador de instalación.
+
+CÓMO VOLVER ATRÁS
+
+Cerrá el juego y desactivá la adaptación desde Mods. Para recuperar
+una versión anterior, volvé al perfil de respaldo que guardaste.
+Conservá tus partidas y los datos convertidos.
+
+CRÉDITOS
+
+Traducción original al español de Jin Kisaragi.
+Soy Dogratish. Hice la adaptación a Project Zohar con asistencia
+de inteligencia artificial para las tareas técnicas y de programación.
+Mantengo este proyecto de forma independiente de Project Zohar.
+
+https://github.com/dogratish/Xenosaga-III-Zohar-ES
