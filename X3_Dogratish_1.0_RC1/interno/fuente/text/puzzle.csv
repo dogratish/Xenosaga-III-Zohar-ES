@@ -1,0 +1,14 @@
+id,context,original,text
+actor_stage_0_0_clear,"the puzzle game, src/ov04/actor.c",STAGE 0-0 CLEAR!, FASE 0-0 LISTA!
+actor_stage_0_clear,"the puzzle game, src/ov04/actor.c", STAGE 0 CLEAR! ,  FASE 0 LISTA! 
+actor_world_0_clear,"the puzzle game, src/ov04/actor.c",WORLD 0 CLEAR!!!,MUNDO 0 LISTO!!!
+actor_edit_world_clear,"the puzzle game, src/ov04/actor.c",EDIT WORLD CLEAR,FIN MUNDO EDIT. 
+board_play_world_0_00,"the puzzle game, src/ov04/board_play.c",...WORLD 0-00,...MUNDO 0-00
+board_play_edit_stage_00,"the puzzle game, src/ov04/board_play.c",EDIT STAGE 00,EDIT. FASE 00
+board_play_this_stage_s_gimmickspeed_is,"the puzzle game, src/ov04/board_play.c",This Stage's GimmickSpeed is the same as -,Los mecanismos de esta fase van
+board_play_the_japanese_edition_with_a,"the puzzle game, src/ov04/board_play.c",the Japanese edition. With a thing!,a la velocidad de la versión japonesa.
+g_stage_file_error_text,"the puzzle game, src/ov04/menus.c",That stage file doesn't exist.,Esa fase no existe.
+options_empty,"the puzzle game, src/ov04/options.c",EMPTY!,VACÍO!
+options_nohint,"the puzzle game, src/ov04/options.c",NoHint!,Sin pista
+g_result_times_text,"the puzzle game, src/ov04/menus.c","<s0>$prop1;$xx3,12;$xx7,1;$han1;$zoom16,16;[TIME RANK] \n1st --:--:--\n2nd --:--:--\n3rd --:--:--\n4th --:--:--\n5th --:--:--$prop0;$xx3,0;$xx7,0;$zoom16,16;$han0;","<s0>$prop1;$xx3,12;$xx7,1;$han1;$zoom16,16;[ TIEMPOS ] \n1.º --:--:--\n2.º --:--:--\n3.º --:--:--\n4.º --:--:--\n5.º --:--:--$prop0;$xx3,0;$xx7,0;$zoom16,16;$han0;"
+g_result_scores_text,"the puzzle game, src/ov04/menus.c","<s0>$prop1;$xx3,12;$xx7,1;$han1;$zoom16,16;[NUMS RANK] \n1st ---- pts\n2nd ---- pts\n3rd ---- pts\n4th ---- pts\n5th ---- pts$prop0;$xx3,0;$xx7,0;$zoom16,16;$han0;","<s0>$prop1;$xx3,12;$xx7,1;$han1;$zoom16,16;[ PUNTOS  ] \n1.º ---- pts\n2.º ---- pts\n3.º ---- pts\n4.º ---- pts\n5.º ---- pts$prop0;$xx3,0;$xx7,0;$zoom16,16;$han0;"

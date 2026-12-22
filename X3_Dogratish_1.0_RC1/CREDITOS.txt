@@ -1,0 +1,19 @@
+Traducción original al español de Jin Kisaragi.
+Adaptación a Project Zohar de Dogratish.
+Asistencia técnica y de programación mediante inteligencia artificial.
+
+Adaptación no oficial, independiente de Project Zohar.
+El integrador deriva del diagnóstico 0.1.0 de Dogratish.
+
+Project Zohar 0.3.1, licencia MIT
+https://github.com/OpokXeno/project-zohar/releases/tag/0.3.1
+4de2fcf56735af9d37ede45cb6dd8a1bab23da79
+Se conserva el aviso de licencia en interno/Licencia_Zohar.txt.
+
+Xenosaga3PythonExtractor 0.3.0, Jessi Ray Godsibb, licencia MIT
+https://github.com/JessiGodsibb/Xenosaga3PythonExtractor
+712b1436e29b5f7bf0bef5a3d8c07929f0766dce
+Se usó como referencia y verificación local independiente. No se incluye.
+
+Documentación de traducción
+https://zohar.godsibb.net/translate

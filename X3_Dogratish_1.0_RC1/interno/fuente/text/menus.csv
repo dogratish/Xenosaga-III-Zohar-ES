@@ -1,0 +1,65 @@
+id,context,original,text
+autosave_slot_label,the main program,AUTOSAVE,AUTOGUARDADO
+autosave_slot_empty,the main program,No autosave yet,Sin autoguardado
+autosave_slot_locked,the main program,Autosave: load only,Solo para cargar
+autosave_age_now,the main program,just now,ahora mismo
+autosave_age_minutes,the main program,%d min ago,hace %d min
+autosave_age_hours,the main program,%d h ago,hace %d h
+autosave_age_days,the main program,%d days ago,hace %d días
+button_symbols_xbox_words,the main program,L1=LB|R1=RB|L2=LT|R2=RT|L3=LS|R3=RS|SELECT button=BACK button|SELECT menu=BACK menu|left analog stick=left stick|right analog stick=right stick|Left analog stick=Left stick|Right analog stick=Right stick|analog controller (DUALSHOCK*)=controller|analog controller's=controller's,L1=LB|R1=RB|L2=LT|R2=RT|L3=LS|R3=RS|SELECT button=BACK button|SELECT menu=BACK menu|left analog stick=left stick|right analog stick=right stick|Left analog stick=Left stick|Right analog stick=Right stick|analog controller (DUALSHOCK*)=controller|analog controller's=controller's|SELECT=BACK|mando analógico (DUALSHOCK*)=mando|joystick izquierdo=stick izquierdo|joystick derecho=stick derecho|Joystick izquierdo=Stick izquierdo|Joystick derecho=Stick derecho
+save_anywhere_menu_label,the main program,Save,Guardar
+save_anywhere_menu_help,the main program,Save the game where you stand.,Guarda la partida aquí.
+save_pc_vibration,the main program,Set controller vibration.,Activar la vibración del mando.
+save_pc_folder,the main program,Save folder,Carpeta de guardado
+save_pc_title_save,the main program,Save,Guardar
+save_pc_title_load,the main program,Load,Cargar
+save_pc_prepare_question,the main program,Prepare the save folder?,¿Preparar la carpeta de guardado?
+save_pc_no_access,the main program,Unable to access the save folder.,No se puede acceder a la carpeta de guardado.
+save_pc_no_space,the main program,"Insufficient space in the save folder.
+Xenosaga III requires
+%dKB of free space to save data.","No hay espacio para guardar.
+Xenosaga III necesita
+%d KB libres para guardar datos."
+save_pc_folder_not_ready,the main program,The save folder is not ready.,La carpeta de guardado no está lista.
+save_pc_preparing,the main program,"Preparing the save folder.
+Please do not close the game.","Preparando la carpeta de guardado.
+No cierres el juego."
+save_pc_prepare_failed,the main program,"The save folder could not be prepared.
+Check the save folder and try again.","No se pudo preparar la carpeta.
+Compruébala y reinténtalo."
+save_pc_checking,the main program,"Checking save data.
+Please do not close the game.","Comprobando los datos guardados.
+No cierres el juego."
+save_pc_creating,the main program,Creating Xenosaga III save data.,Creando datos de Xenosaga III.
+save_pc_loading_selected,the main program,Loading selected data.,Cargando los datos elegidos.
+save_pc_saving,the main program,"Saving.
+Please do not close the game.","Guardando.
+No cierres el juego."
+save_pc_loading,the main program,"Loading data.
+Please do not close the game.","Cargando datos.
+No cierres el juego."
+save_pc_save_failed,the main program,"Save failed.
+Check the save folder and try again.","Error al guardar.
+Comprueba la carpeta y reinténtalo."
+save_pc_load_failed,the main program,"Load failed.
+Check the save folder and try again.","Error al cargar.
+Comprueba la carpeta y reinténtalo."
+save_pc_checking_short,the main program,Checking save data.,Comprobando los datos guardados.
+data_pc_disc_missing,the main program,Disc data is not available.,Datos del disco no disponibles.
+data_pc_disc_title,the main program,DISC DATA,DATOS DEL DISCO
+disc_pc_checking,the main program,Checking disc data...,Comprobando los datos del disco...
+disc_pc_wait_1,the main program,"Disc 1 data is not converted yet.
+Convert Disc 1 in the launcher to continue.","Faltan los datos del disco 1.
+Convierte el disco 1 en el lanzador."
+disc_pc_wait_2,the main program,"Disc 2 data is not converted yet.
+Convert Disc 2 in the launcher to continue.","Faltan los datos del disco 2.
+Convierte el disco 2 en el lanzador."
+logo_pc_check_folder,the main program,\31\3Please check that the save folder can be written to\nand that the disk has free space.\n\n\button1 button: Cancel,\31\3Comprueba que puedas escribir en la carpeta\nde guardado y que haya espacio libre.\n\nBotón \button1: Cancelar
+logo_pc_folder_unusable,the main program,\31\3The save folder cannot be used.,\31\3No se puede usar la carpeta de guardado.
+logo_pc_no_controller,the main program,\31\3No controller detected.\n\nPlease connect a controller or use the keyboard.,\31\3No se ha detectado ningún mando.\n\nConecta un mando o usa el teclado.
+logo_pc_no_space,the main program,\31\3Insufficient space\nin the save folder.,\31\3No hay espacio suficiente\nen la carpeta de guardado.
+options_help_key,the main program,More help,Más ayuda
+movie_dolby_on_text,"the main program, src/main/movieList.c",ON,Sí
+movie_dolby_off_text,"the main program, src/main/movieList.c",OFF,No
+pickup_create_gold,"the main program, src/main/pickupCreate.c",GOLD,ORO
+g_panel_no_label,"the main program, src/main/dbEntryViewer.c",No.,N.º

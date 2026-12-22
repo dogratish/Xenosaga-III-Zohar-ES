@@ -1,0 +1,16 @@
+# Historial de cambios
+
+## [1.0 RC1](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/tag/v1.0-rc1)
+
+- Preparé la primera candidata para Project Zohar 0.3.1 con un integrador, un generador del mod y un verificador de instalación.
+- Comparé las 19.223 filas de las 865 tablas con la beta.2. Todas coincidieron.
+- Volví a medir el ajuste de tiempo en el motor y confirmé las 32 muestras de referencia.
+- Incluí una [lista de pruebas](X3_Dogratish_1.0_RC1/PRUEBAS.txt) y una [guía de instalación y reversión](X3_Dogratish_1.0_RC1/INSTALACION.txt).
+
+## Beta 2
+
+Corregí el inicio de un subtítulo que apenas llegaba a verse. Mantuve su texto, su cierre y las demás marcas. Revisé otras entradas breves y medí los márgenes de una selección de líneas en 4:3 y 16:9.
+
+## Beta 1
+
+Preparé los dos discos y adapté textos de interfaz que el motor de PC gestiona por separado. En el [historial del paquete](X3_Dogratish_1.0_RC1/CAMBIOS.txt) detallo los cambios de las versiones anteriores.

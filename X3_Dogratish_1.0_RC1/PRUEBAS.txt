@@ -1,0 +1,23 @@
+LISTA DE PRUEBA · 1.0 RC1
+
+Podés marcar cada punto en una copia de este archivo. Usá una partida
+nueva de prueba y una ranura libre. No sobrescribas tus partidas habituales.
+
+[ ] El verificador indica CORRECTO antes de empezar.
+[ ] En Mods aparece una sola adaptación 1.0 RC1 habilitada.
+[ ] El juego arranca y responde a los controles.
+[ ] Los menús mantienen el español, los acentos y los signos de apertura.
+[ ] Con subtítulos activados se leen completas las líneas inferiores y
+    laterales. Comprobá la relación de aspecto que usás habitualmente.
+[ ] Las voces están en japonés. Contrastá varias entradas con las voces,
+    incluida alguna breve. Observá si aparece un desfase persistente.
+[ ] En el primer punto que lo permita, guardá en una ranura libre. Anotá la
+    hora o el tiempo de juego, cerrá el programa y cargá desde el mismo perfil.
+[ ] Al llegar de forma natural al cambio de disco, comprobá la continuidad
+    y que el guardado nuevo siga cargando correctamente.
+
+Si una casilla falla, anotá la versión de Zohar, el número de casilla, el
+formato de pantalla, si ocurre siempre y el tiempo aproximado de partida.
+Usá una descripción técnica breve, sin transcribir diálogos ni adjuntar
+capturas. Un punto todavía no alcanzado queda pendiente. La comprobación
+automática de archivos no certifica por sí sola estas pruebas.
