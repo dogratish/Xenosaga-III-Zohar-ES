@@ -1,5 +1,12 @@
 # Historial de cambios
 
+## [1.0 RC1.1](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/tag/v1.0-rc1.1)
+
+- Agregué un asistente de Windows para crear y verificar dos copias compatibles a partir de las ISO de Jin.
+- Incluí el ZPK y el LEEME en la misma descarga para simplificar la instalación.
+- Conservé el mod de la RC1 y el integrador sin cambios. Si ya funcionan, no hace falta volver a preparar los discos.
+- Publiqué el código del asistente y documenté las pruebas de conversión, cancelación, guardado y carga.
+
 ## [1.0 RC1](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/tag/v1.0-rc1)
 
 - Actualicé las guías y la descripción del mod en el gestor. Conservé el contenido de la traducción y los controles del integrador.

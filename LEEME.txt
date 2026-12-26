@@ -1,18 +1,39 @@
 XENOSAGA EPISODE III EN ESPAÑOL PARA PROJECT ZOHAR
-Versión 1.0 RC1 · Windows x64 · Project Zohar
+Paquete 1.0 RC1.1 · Mod 1.0 RC1 · Windows x64
 
 Adapté la traducción de Jin Kisaragi para jugar Xenosaga Episode III en español con las voces en japonés. Recuperé los textos de interfaz que Project Zohar gestiona por separado y corregí el inicio de un subtítulo que apenas llegaba a verse.
 
-Incluí el mod listo para importar. El archivo que tenés que elegir es
-X3_Dogratish_1.0_RC1.zpk
+Si mi mod 1.0 RC1 ya funciona en tu perfil, podés seguir usándolo.
+En esta revisión agregué un asistente para preparar los discos. Mantuve
+intactos el ZPK, la traducción y las partidas.
 
-REQUISITOS
+QUÉ NECESITÁS
 
-Necesitás un perfil de Project Zohar con los dos discos de la edición
-estadounidense ya convertidos a partir de las ISO con la traducción de
-Jin Kisaragi v1.0 para la edición Undub.
-Si todavía no preparaste el perfil, leé el apartado siguiente.
-Para importar el ZPK en un perfil compatible no hace falta Python.
+Usá tus dos ISO de la edición estadounidense con la traducción de
+Jin Kisaragi v1.0 para Undub ya aplicada. Necesitás Project Zohar
+para Windows x64 y, para el asistente, .NET Framework 4.5 o posterior.
+Reservá 8,1 GiB para las dos copias y espacio adicional para convertirlas
+con Zohar. Usá una unidad NTFS o exFAT con espacio suficiente.
+
+SI TODAVÍA TENÉS LAS DOS ISO O APARECE EL ERROR -9
+
+Incluí el asistente y el mod juntos en el ZIP del asistente.
+Si descargaste únicamente el mod, el asistente se consigue acá
+https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/tag/v1.0-rc1.1
+
+1. Extraé el ZIP del asistente en una carpeta nueva y ejecutá
+   Preparar_ISO_Episode_III.exe
+2. Elegí las dos ISO de Jin. Podés seleccionarlas juntas en cualquier orden.
+3. Elegí la carpeta de destino y pulsá «Preparar copias».
+   Esperá el mensaje «Copias verificadas» y pulsá «Abrir carpeta».
+4. En Project Zohar, abrí Episode III y prepará un perfil nuevo.
+   Dentro de «Episode III - ISO para Zohar», elegí «Disco 1 - Zohar.iso»
+   como disco 1 y «Disco 2 - Zohar.iso» como disco 2. Terminá la conversión.
+5. Seguí los pasos de instalación del mod que figuran abajo.
+   El ZPK está en el ZIP extraído, junto al asistente.
+
+No hace falta instalar Python, descargar xdelta ni usar el integrador para
+este método. Las copias se preparan para Zohar. Conservá tus ISO de Jin.
 
 INSTALACIÓN EN UN PERFIL YA PREPARADO
 
@@ -28,17 +49,16 @@ INSTALACIÓN EN UN PERFIL YA PREPARADO
    Desactivá también cualquier complemento anterior de sincronía.
 6. Iniciá el juego desde ese mismo perfil.
 
-SI TODAVÍA TENÉS LAS ISO SIN CONVERTIR
+SI ALGO NO FUNCIONA
 
-Usá el integrador que dejé en la misma versión de GitHub.
-https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/tag/v1.0-rc1
-El integrador solo acepta las herramientas oficiales de Zohar que pude verificar.
-Archivo del integrador · X3_Dogratish_1.0_RC1.zip
+Si la edición no coincide, revisá los discos, la traducción y la Undub.
+Usá imágenes ISO completas. Si la carpeta ya existe, elegí otro destino.
+Si aparece el error -9, comprobá que estés eligiendo las dos copias nuevas.
+No mezcles un disco de origen con una copia preparada. Si usaste «Cancelar»,
+esperá a que vuelva a habilitarse «Preparar copias».
 
-Extraelo y ejecutá INTEGRAR.cmd para preparar ambos discos. Al terminar,
-abrí Perfil_X3_ES con ABRIR_GESTOR.cmd e importá el ZPK de este ZIP.
-Si ya tenés el ZPK, podés omitir CREAR_MOD.cmd.
-El integrador incluye la guía completa y un verificador de instalación.
+También mantuve el integrador como alternativa en la misma publicación.
+Al terminar, abrí el perfil del integrador e importá el ZPK del ZIP del mod.
 
 CÓMO VOLVER ATRÁS
 
