@@ -3,12 +3,11 @@ Adaptación a Project Zohar de Dogratish.
 Asistencia técnica y de programación mediante inteligencia artificial.
 
 Adaptación no oficial, independiente de Project Zohar.
-El integrador deriva del diagnóstico 0.1.0 de Dogratish.
 
 Project Zohar, licencia MIT
 https://github.com/OpokXeno/project-zohar/releases
 4de2fcf56735af9d37ede45cb6dd8a1bab23da79
-Se conserva el aviso de licencia en interno/Licencia_Zohar.txt.
+Se conserva el aviso de licencia en Licencia_Zohar.txt.
 
 Xenosaga3PythonExtractor 0.3.0, Jessi Ray Godsibb, licencia MIT
 https://github.com/JessiGodsibb/Xenosaga3PythonExtractor

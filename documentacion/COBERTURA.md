@@ -14,4 +14,4 @@ El objetivo es preservar el trabajo de Jin Kisaragi en la edición Undub v1.0 y 
 
 Estas cifras cuentan filas y comprobaciones técnicas. Hay términos en inglés conservados por decisión del traductor y elementos que el port muestra por otras vías. Los textos de PC se atribuyen a la adaptación cuando no existe una equivalencia directa en los discos. La comprobación de medios no garantiza la coincidencia fonética.
 
-Probé la RC1 con Project Zohar para Windows x64. El integrador solo acepta las herramientas oficiales de Zohar que pude verificar.
+Probé la RC1 con Project Zohar para Windows x64.
