@@ -8,8 +8,8 @@ using System.Reflection;
 
 [assembly: AssemblyTitle("Preparar ISO para Project Zohar")]
 [assembly: AssemblyCompany("Dogratish")]
-[assembly: AssemblyVersion("1.0.1.1")]
-[assembly: AssemblyInformationalVersion("1.0 RC1.1")]
+[assembly: AssemblyVersion("1.0.1.2")]
+[assembly: AssemblyInformationalVersion("1.0 RC1.2")]
 
 namespace Asistente
 {
@@ -39,13 +39,13 @@ namespace Asistente
     internal sealed class Ventana : Form
     {
         private static readonly Color Tinta = Color.FromArgb(23, 37, 68);
-        private static readonly Color Azul = Color.FromArgb(37, 78, 172);
+        private static readonly Color Azul = Datos.Episodio.Equals("II") ? Color.FromArgb(30, 82, 166) : Color.FromArgb(82, 66, 167);
         private static readonly Color Gris = Color.FromArgb(73, 89, 115);
         private readonly TextBox[] rutas = new TextBox[3];
         private readonly Button[] elegir = new Button[3];
         private readonly Button preparar, secundario;
         private readonly Label aviso, cifra;
-        private readonly ProgressBar barra;
+        private readonly Progreso barra;
         private CancellationTokenSource cancelacion;
         private string resultado;
 
@@ -60,10 +60,9 @@ namespace Asistente
 
         private Button Boton(string s, int x, int y, int w, bool principal)
         {
-            var b = new Button {Text = s, Bounds = new Rectangle(x,y,w,38), FlatStyle = FlatStyle.Flat,
-                BackColor = principal ? Azul : Color.White, ForeColor = principal ? Color.White : Azul,
-                Cursor = Cursors.Hand, Font = new Font("Segoe UI", 10, FontStyle.Bold)};
-            b.FlatAppearance.BorderColor = principal ? Azul : Color.FromArgb(188,201,224);
+            var b = new BotonPlano {Text = s, Bounds = new Rectangle(x,y,w,y>500 ? 44 : 40),
+                Principal = principal, Acento = Azul, FlatStyle = FlatStyle.Flat, BackColor = Color.White,
+                Cursor = Cursors.Hand, Font = new Font("Segoe UI",10,FontStyle.Bold)};
             Controls.Add(b);
             return b;
         }
@@ -74,37 +73,46 @@ namespace Asistente
             Font = new Font("Segoe UI", 10);
             AutoScaleDimensions = new SizeF(96F,96F);
             AutoScaleMode = AutoScaleMode.Dpi;
-            ClientSize = new Size(688, 558);
+            ClientSize = new Size(948,604);
             BackColor = Color.White;
             ForeColor = Tinta;
             FormBorderStyle = FormBorderStyle.FixedSingle;
             StartPosition = FormStartPosition.CenterScreen;
             MaximizeBox = false;
-            Text = "Episode " + Datos.Episodio + " en español · Dogratish · 1.0 RC1.1";
-            Texto("EPISODE " + Datos.Episodio + "     /     PROJECT ZOHAR",28,17,625,25,10,Azul,true);
-            Texto("Prepará tus dos ISO",26,43,635,46,22,Tinta,true);
-            Texto("Usá las ISO de EE. UU. con la traducción de Jin v1.0 para " + Datos.Edicion + ".\nPodés elegirlas en cualquier orden. Los originales quedan intactos.",28,91,635,53,10.5f,Gris,false);
+            Text = "Episode " + Datos.Episodio + " en español · Dogratish · 1.0 RC1.2";
+            Icon = Icon.ExtractAssociatedIcon(typeof(Ventana).Assembly.Location);
+            Controls.Add(new Portada { Bounds = new Rectangle(0,0,416,604) });
+            Texto("PROJECT  ZOHAR",448,22,225,22,9.5f,Azul,true);
+            var id = Texto("EPISODE " + Datos.Episodio,699,22,216,22,9.5f,Azul,true);
+            id.TextAlign = ContentAlignment.MiddleRight;
+            Texto("Prepará tus dos ISO",445,46,467,49,23,Tinta,true);
+            Texto("Usá los discos de EE. UU. con la traducción de Jin v1.0\npara " + Datos.Edicion +
+                ". Los originales quedan intactos.",448,96,468,46,10.5f,Gris,false);
             for (int i = 0; i < 3; ++i)
             {
-                int fila = i, y = 153 + i * 70;
+                int fila = i, y = 156 + i * 78;
                 string titulo = i == 2 ? "Carpeta de destino" : (i == 0 ? "Primera ISO" : "Segunda ISO");
-                Texto(titulo,28,y,550,22,10,Tinta,true);
-                rutas[i] = new TextBox {Bounds = new Rectangle(30,y+27,506,29), AccessibleName = titulo, ReadOnly = true,
-                    BackColor = Color.FromArgb(244,247,252), BorderStyle = BorderStyle.FixedSingle, ForeColor = Tinta,
-                    Font = new Font("Segoe UI",11)};
-                Controls.Add(rutas[i]);
-                elegir[i] = Boton(i == 2 ? "Carpeta…" : "Elegir ISO…",548,y+21,110,false);
+                Texto(titulo,448,y,444,21,10,Tinta,true);
+                rutas[i] = new TextBox { AccessibleName = titulo, ReadOnly = true, ForeColor = Tinta,
+                    Font = new Font("Segoe UI",10)};
+                var entrada = new Entrada(i == 2, rutas[i], delegate {
+                    if (elegir[fila].Enabled) Elegir(fila);
+                });
+                entrada.Bounds = new Rectangle(451,y+26,339,40);
+                Controls.Add(entrada);
+                elegir[i] = Boton(i == 2 ? "Examinar…" : "Elegir ISO…",800,y+26,114,false);
                 elegir[i].AccessibleName = "Elegir " + titulo;
                 elegir[i].Click += delegate { Elegir(fila); };
             }
-            Texto("Necesitás " + Datos.Espacio + " libres para las copias, además del espacio que use Zohar.",28,361,635,26,9.5f,Gris,false);
-            barra = new ProgressBar {Bounds = new Rectangle(30,399,565,12), Style = ProgressBarStyle.Continuous};
+            Texto("Reservá " + Datos.Espacio + " libres para las copias y espacio adicional para Zohar.",
+                448,385,468,40,9.5f,Gris,false);
+            barra = new Progreso {Bounds = new Rectangle(451,443,402,9), Acento = Azul};
             Controls.Add(barra);
-            cifra = Texto("0 %",602,392,58,25,10,Azul,true);
+            cifra = Texto("0 %",855,434,62,26,10,Azul,true);
             cifra.TextAlign = ContentAlignment.MiddleRight;
-            aviso = Texto("Elegí los dos archivos y una carpeta para guardar las copias.",28,419,630,74,10,Gris,false);
-            secundario = Boton("Cerrar",312,499,138,false);
-            preparar = Boton("Preparar copias",462,499,196,true);
+            aviso = Texto("",448,460,469,72,10,Gris,false);
+            secundario = Boton("Cerrar",451,535,132,false);
+            preparar = Boton("Preparar copias",593,535,321,true);
             preparar.Click += delegate { if (resultado == null) Iniciar(); else MostrarCarpeta(); };
             secundario.Click += delegate { if (cancelacion == null) Close(); else Cancelar(); };
             FormClosing += delegate(object sender, FormClosingEventArgs e)
@@ -150,7 +158,7 @@ namespace Asistente
         {
             preparar.Enabled = false;
             aviso.ForeColor = Gris;
-            aviso.Text = "Elegí las dos ISO de Jin. Podés seleccionarlas juntas.";
+            aviso.Text = "Podés seleccionar ambas ISO juntas, en cualquier orden.";
             if (rutas[0].TextLength == 0 || rutas[1].TextLength == 0) return;
             try { Motor.Ordenar(rutas[0].Text, rutas[1].Text); }
             catch (Exception e) { Error(Motor.Mensaje(e)); return; }
@@ -197,7 +205,7 @@ namespace Asistente
                 barra.Value = 100;
                 cifra.Text = "100 %";
                 aviso.ForeColor = Color.FromArgb(12,108,82);
-                aviso.Text = "Copias verificadas. En Zohar, convertí Disco 1 y Disco 2 de la carpeta nueva. Después, en Mods → Episode " + Datos.Episodio + ", importá " + Datos.Mod + " del ZIP extraído.";
+                aviso.Text = "Copias verificadas. Convertí los dos discos en Zohar.\nDespués, importá " + Datos.Mod + " desde Mods.";
                 preparar.Text = "Abrir carpeta";
             }
             catch (Exception e)

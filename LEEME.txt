@@ -1,11 +1,11 @@
 XENOSAGA EPISODE III EN ESPAÑOL PARA PROJECT ZOHAR
-Paquete 1.0 RC1.1 · Mod 1.0 RC1 · Windows x64
+Paquete 1.0 RC1.2 · Mod 1.0 RC1 · Windows x64
 
 Adapté la traducción de Jin Kisaragi para jugar Xenosaga Episode III en español con las voces en japonés. Recuperé los textos de interfaz que Project Zohar gestiona por separado y corregí el inicio de un subtítulo que apenas llegaba a verse.
 
 Si mi mod 1.0 RC1 ya funciona en tu perfil, podés seguir usándolo.
-En esta revisión agregué un asistente para preparar los discos. Mantuve
-intactos el ZPK, la traducción y las partidas.
+Actualicé el fondo y el ícono del asistente. Ambos vienen dentro del EXE.
+Mantuve el mismo ZPK y el método de preparación de las copias.
 
 QUÉ NECESITÁS
 
@@ -19,7 +19,7 @@ SI TODAVÍA TENÉS LAS DOS ISO O APARECE EL ERROR -9
 
 Incluí el asistente y el mod juntos en el ZIP del asistente.
 Si descargaste únicamente el mod, el asistente se consigue acá
-https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/tag/v1.0-rc1.1
+https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/tag/v1.0-rc1.2
 
 1. Extraé el ZIP del asistente en una carpeta nueva y ejecutá
    Preparar_ISO_Episode_III.exe

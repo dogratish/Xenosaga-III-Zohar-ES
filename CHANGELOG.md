@@ -1,5 +1,11 @@
 # Historial de cambios
 
+## [1.0 RC1.2](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/tag/v1.0-rc1.2)
+
+- Incorporé un fondo y un ícono para Episode III dentro del ejecutable del asistente.
+- Separé la imagen de los controles y ajusté los colores, la barra de progreso y las indicaciones.
+- Mantuve los mismos discos compatibles, el mod y el integrador.
+
 ## [1.0 RC1.1](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/tag/v1.0-rc1.1)
 
 - Agregué un asistente de Windows para crear y verificar dos copias compatibles a partir de las ISO de Jin.
