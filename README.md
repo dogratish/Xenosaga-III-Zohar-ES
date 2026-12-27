@@ -4,7 +4,9 @@
 
 [Descargar el asistente con el mod](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/download/v1.0-rc1.2/Xenosaga_III_Zohar_ES_v1.0-RC1.2_Asistente.zip) · [Todas las descargas](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/tag/v1.0-rc1.2) · [Guía en texto](LEEME.txt)
 
-Adapté la traducción de Jin Kisaragi para jugar Xenosaga Episode III en español con las voces en japonés. Recuperé los textos de interfaz que Project Zohar gestiona por separado y corregí el inicio de un subtítulo que apenas llegaba a verse.
+Con la autorización de **Jin Kisaragi**, publico mi adaptación de su traducción al español de **Xenosaga Episode III** para Project Zohar.
+
+Conservé las voces en japonés de la edición Undub. Recuperé los textos de interfaz que Project Zohar gestiona por separado y corregí el inicio de un subtítulo que apenas llegaba a verse.
 
 Personalicé el asistente de Episode III con un fondo y un ícono propios. Los integré en el ejecutable y organicé los controles para que las rutas y el progreso se lean con claridad. **Si ya jugás con la RC1, podés conservar tu instalación.**
 
@@ -43,13 +45,13 @@ Probé la nueva interfaz en Windows con archivos de prueba. Comprobé la selecci
 
 En la revisión anterior comprobé con las ISO reales que el asistente genera las mismas copias que probé dentro del juego con la RC1. Verifiqué el reconocimiento de ambos discos, el inicio de partida, el guardado manual y automático y la carga después de reiniciar. Coincidieron las 64 muestras visuales en 4:3 y 16:9. El motor no registró errores. Los tres avisos de memoria se repitieron en los mismos puntos al desactivar el ZPK.
 
-La selección de disco se ensayó con partidas preparadas. Me queda probar el cambio natural de disco, completar el recorrido y contrastar los subtítulos con las voces. Hice las pruebas de conversión con las herramientas de consola de Zohar.
+Probé la selección de disco con partidas preparadas. Me queda probar el cambio natural de disco, completar el recorrido y contrastar los subtítulos con las voces. Hice las pruebas de conversión con las herramientas de consola de Zohar.
 
 [Pruebas y límites del asistente](asistente/README.md) · [Pruebas sin spoilers](documentacion/PRUEBAS.txt) · [Cobertura de la RC1](documentacion/COBERTURA.md) · [Historial](CHANGELOG.md) · [Huellas SHA-256](SHA256SUMS.txt)
 
 ## Créditos
 
-Quiero agradecerle a **Jin Kisaragi** por su traducción original al español. Agradezco al equipo de [Project Zohar](https://github.com/OpokXeno/project-zohar) por su trabajo en la versión de PC.
+Le agradezco a **Jin Kisaragi** por su traducción original y por darme permiso para compartir esta adaptación. Agradezco al equipo de [Project Zohar](https://github.com/OpokXeno/project-zohar) por su trabajo en la versión de PC.
 
 Soy **Dogratish**. Hice la adaptación a Project Zohar con asistencia de inteligencia artificial para las tareas técnicas y de programación. En [Créditos](documentacion/CREDITOS.txt) detallo las herramientas que usé y sus licencias.
 
