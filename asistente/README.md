@@ -1,4 +1,6 @@
-# Asistente para Episode III
+# Asistente opcional para Episode III
+
+Te recomiendo probar primero la [instalación directa](../README.md#instalación-directa). Conservé el asistente para quienes todavía encuentren el error -9 al convertir las ISO traducidas.
 
 Preparé este asistente para mi adaptación de la traducción de Jin Kisaragi, que publico con su autorización.
 

@@ -2,6 +2,7 @@
 
 ## [1.0 RC1.2](https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/tag/v1.0-rc1.2)
 
+- Actualicé la guía y el LEEME del ZIP del mod tras la [corrección de Project Zohar](https://github.com/OpokXeno/project-zohar/commit/28438d8c6c5e4eb69b954345a12c6db7af0b6704). Recomiendo convertir directamente las dos ISO traducidas y dejé el asistente como alternativa para el error -9. Actualicé las huellas sin cambiar el ZPK ni el ZIP del asistente.
 - Hice pública mi adaptación con la autorización de Jin Kisaragi, autor de la traducción al español. Conservé el paquete 1.0 RC1.2 y el mod 1.0 RC1.
 - Simplifiqué las descargas. Podés elegir el asistente con el mod o el ZPK con su guía para un perfil compatible. Actualicé los LEEME y las huellas de los ZIP sin cambiar los ejecutables ni el mod.
 - Incorporé un fondo y un ícono para Episode III dentro del ejecutable del asistente.

@@ -1,42 +1,32 @@
 XENOSAGA EPISODE III EN ESPAÑOL PARA PROJECT ZOHAR
-Paquete 1.0 RC1.2 · Mod 1.0 RC1 · Windows x64
+Paquete 1.0 RC1.2 · Mod 1.0 RC1
 
-Con la autorización de Jin Kisaragi, publico mi adaptación al español de
-Xenosaga Episode III para Project Zohar. La traducción original es de Jin.
+Con la autorización de Jin Kisaragi, publico mi adaptación de su traducción
+al español de Xenosaga Episode III para Project Zohar.
 
-Conservé las voces en japonés de la edición Undub. Recuperé los textos de interfaz que Project Zohar gestiona por separado y corregí el inicio de un subtítulo que apenas llegaba a verse.
+Si ya jugás con la RC1, no hace falta reinstalar el mod ni volver a
+convertir los discos.
 
-QUÉ NECESITÁS
+INSTALACIÓN DIRECTA
 
-Usá tus dos discos de la edición estadounidense con la traducción española
-v1.0 de Jin Kisaragi para la edición Undub ya aplicada y Project Zohar para Windows.
-Podés conseguir Zohar en https://github.com/OpokXeno/project-zohar/releases
+Necesitás las dos ISO de la edición estadounidense Undub,
+ambas con la traducción al español v1.0 de Jin Kisaragi ya aplicada.
+Usá Project Zohar actualizado.
+https://github.com/OpokXeno/project-zohar/releases/latest
 
-SI EMPEZÁS CON LAS ISO DE JIN
+En Project Zohar, elegí Episode III y convertí directamente las dos ISO
+traducidas. Probá primero sin el asistente. Si ya las convertiste, usá
+ese mismo perfil.
 
-Incluí todo lo necesario para preparar las copias e instalar el mod en este ZIP.
-Usá Windows x64 con .NET Framework 4.5 o posterior. Reservá 8,1 GiB para
-las copias en una unidad NTFS o exFAT y espacio adicional para Zohar.
+La corrección de Project Zohar también abarca Episode III. Todavía no probé la conversión directa con las dos ISO de Jin de este episodio.
 
-1. Extraé todo el ZIP en una carpeta nueva. El programa y el ZPK van juntos.
-2. Ejecutá Preparar_ISO_Episode_III.exe y elegí las dos ISO traducidas.
-   Podés seleccionarlas juntas en cualquier orden.
-3. Elegí una carpeta de destino y pulsá «Preparar copias».
-   Esperá a que aparezca «Copias verificadas» y pulsá «Abrir carpeta».
-4. En Project Zohar, elegí Episode III y creá un perfil nuevo.
-   En la carpeta «Episode III - ISO para Zohar» seleccioná
-   «Disco 1 - Zohar.iso» como disco 1 y «Disco 2 - Zohar.iso» como disco 2.
-   Cuando termine la conversión, instalá el mod como explico abajo.
-
-Si Zohar muestra el error -9, comprobá que elegiste las dos copias nuevas.
-Si la edición no coincide, revisá el parche y la Undub de ambos discos.
-El asistente conserva los originales. Si el destino ya existe, elegí otro.
-
-Si ya tenés ambos discos traducidos y convertidos, pasá directo al mod.
+Si todavía no tenés el mod, descargá el archivo
+Xenosaga_III_Zohar_ES_v1.0-RC1.2_Mod.zip desde
+https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/tag/v1.0-rc1.2
 
 INSTALAR EL MOD
 
-1. Extraé el ZIP completo. Dejá el archivo .zpk tal como está.
+1. Extraé el ZIP que descargaste. Dejá el archivo .zpk tal como está.
 2. Cerrá el juego. Si venís de una beta, conservá una copia del perfil,
    las partidas y el mod anterior antes de actualizar.
 3. Abrí el gestor de Project Zohar con el perfil de los discos traducidos.
@@ -55,7 +45,24 @@ menús en español. Para probar el guardado, usá una ranura libre, cerrá el
 juego y cargá esa partida de prueba. Conservá tus partidas anteriores.
 
 Para volver atrás, cerrá el juego y desactivá mi adaptación desde Mods.
-Si ya jugás con la RC1, podés conservar tu instalación.
+
+SI APARECE EL ERROR -9
+
+Actualizá Zohar y revisá la edición y el parche de ambos discos. Si el error
+persiste o una versión anterior rechaza las ISO, dejé un asistente opcional
+para Windows x64 en la misma publicación.
+https://github.com/dogratish/Xenosaga-III-Zohar-ES/releases/tag/v1.0-rc1.2
+
+1. Extraé Xenosaga_III_Zohar_ES_v1.0-RC1.2_Asistente.zip
+   y ejecutá Preparar_ISO_Episode_III.exe.
+2. Elegí las dos ISO traducidas y una carpeta nueva. Pulsá «Preparar copias».
+3. Cuando aparezca «Copias verificadas», pulsá «Abrir carpeta» y convertí
+   «Disco 1 - Zohar.iso» y «Disco 2 - Zohar.iso» en Project Zohar.
+4. Instalá el .zpk del mismo ZIP como explico arriba. Ambos ZIP incluyen
+   el mismo mod. Solo necesitás activarlo una vez.
+
+El asistente conserva los originales. Requiere .NET Framework 4.5 o posterior
+y 8,1 GiB para las copias en NTFS o exFAT, además del espacio para Zohar.
 
 CRÉDITOS
 
